@@ -1,0 +1,50 @@
+area,year,ownership,industry_code,industry,employment,avg_annual_pay,location_quotient
+23015,2019,total,10,Total all industries,11172,37970,
+23015,2024,total,10,Total all industries,11252,53238,
+23015,2025,total,10,Total all industries,11388,55573,
+23000,2019,total,10,Total all industries,621691,47188,
+23000,2024,total,10,Total all industries,648874,63220,
+23000,2025,total,10,Total all industries,651181,65787,
+23015,2019,private,10,Total private,9553,37699,
+23015,2024,private,10,Total private,9605,53450,
+23015,2025,private,10,Total private,9752,55640,
+23015,2019,private,1011,Natural resources & mining,215,36736,1.47
+23015,2019,private,1012,Construction,687,43273,1.22
+23015,2019,private,1013,Manufacturing,775,42694,0.80
+23015,2019,private,1021,"Trade, transportation & utilities",2150,30850,1.04
+23015,2019,private,1022,Information,142,49181,0.66
+23015,2019,private,1023,Financial activities,414,56293,0.66
+23015,2019,private,1024,Professional & business services,793,57168,0.50
+23015,2019,private,1025,Education & health services,2043,40617,1.17
+23015,2019,private,1026,Leisure & hospitality,1880,26619,1.51
+23015,2019,private,1027,Other services,454,31837,1.32
+23015,2024,private,1011,Natural resources & mining,262,44682,1.96
+23015,2024,private,1012,Construction,860,59461,1.46
+23015,2024,private,1013,Manufacturing,736,53281,0.80
+23015,2024,private,1021,"Trade, transportation & utilities",2118,40949,1.02
+23015,2024,private,1022,Information,146,66709,0.69
+23015,2024,private,1023,Financial activities,408,74160,0.65
+23015,2024,private,1024,Professional & business services,1037,82157,0.63
+23015,2024,private,1025,Education & health services,1913,60071,1.04
+23015,2024,private,1026,Leisure & hospitality,1661,39340,1.37
+23015,2024,private,1027,Other services,463,41219,1.37
+23000,2019,private,1011,Natural resources & mining,7281,41157,0.89
+23000,2019,private,1012,Construction,29987,51654,0.96
+23000,2019,private,1013,Manufacturing,53047,57227,0.99
+23000,2019,private,1021,"Trade, transportation & utilities",117746,39115,1.02
+23000,2019,private,1022,Information,7158,57442,0.60
+23000,2019,private,1023,Financial activities,30481,70030,0.87
+23000,2019,private,1024,Professional & business services,69931,60893,0.78
+23000,2019,private,1025,Education & health services,120085,49342,1.24
+23000,2019,private,1026,Leisure & hospitality,69501,23169,1.01
+23000,2019,private,1027,Other services,17863,35322,0.93
+23000,2024,private,1011,Natural resources & mining,8999,49508,1.17
+23000,2024,private,1012,Construction,35306,71860,1.04
+23000,2024,private,1013,Manufacturing,51820,70453,0.97
+23000,2024,private,1021,"Trade, transportation & utilities",119272,51462,0.99
+23000,2024,private,1022,Information,,,
+23000,2024,private,1023,Financial activities,30664,94759,0.84
+23000,2024,private,1024,Professional & business services,78959,88048,0.84
+23000,2024,private,1025,Education & health services,125264,63710,1.18
+23000,2024,private,1026,Leisure & hospitality,69790,32849,1.00
+23000,2024,private,1027,Other services,18468,48760,0.95
