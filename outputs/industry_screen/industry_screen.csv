@@ -1,0 +1,33 @@
+naics3,industry,jobs_2019,jobs_2024,county_change_pct,maine_change_pct,lq_2024,avg_pay_2024,pay_vs_county_pct,group
+445,Food & beverage retailers,654,698,6.7,4.3,2.98,31590,59,Established and growing
+238,Specialty trade contractors,381,454,19.2,13.9,1.21,57184,107,Established and growing
+236,Construction of buildings,227,291,28.2,17.5,2.18,58615,110,Established and growing
+522,Credit intermediation (banking),252,264,4.8,-5.7,1.42,74979,140,Established and growing
+444,Building material & garden dealers,226,241,6.6,14.2,2.4,47357,89,Established and growing
+813,Membership & civic organizations,198,213,7.6,5.3,2.04,32031,60,Established and growing
+811,Repair & maintenance,129,134,3.9,4.5,1.26,54257,102,Established and growing
+112,Animal production & aquaculture,83,132,59.0,38.1,6.81,47046,88,Established and growing
+237,Heavy & civil engineering construction,79,115,45.6,39.9,1.38,70603,132,Established and growing
+339,Miscellaneous manufacturing,75,82,9.3,-11.4,1.84,53901,101,Established and growing
+312,Beverage manufacturing,15,37,146.7,26.8,1.53,32148,60,Established and growing
+623,Nursing & residential care,527,377,-28.5,-1.6,1.57,46324,87,"Established, losing jobs"
+721,Accommodation,468,362,-22.6,2.0,2.61,50798,95,"Established, losing jobs"
+611,Educational services,310,309,-0.3,4.5,1.33,42630,80,"Established, losing jobs"
+441,Motor vehicle & parts dealers,226,188,-16.8,2.0,1.27,57741,108,"Established, losing jobs"
+713,"Amusement, gambling & recreation",224,167,-25.4,0.7,1.24,45553,85,"Established, losing jobs"
+327,Nonmetallic mineral products,73,60,-17.8,-14.4,1.99,44621,83,"Established, losing jobs"
+814,Private households,55,47,-14.5,-8.7,3.1,55454,104,"Established, losing jobs"
+541,"Professional, scientific & technical services",319,439,37.6,20.3,0.56,86565,162,Emerging (outpacing Maine)
+561,Administrative & support services,310,374,20.6,-9.3,0.6,57145,107,Emerging (outpacing Maine)
+311,Food manufacturing,71,101,42.3,1.1,0.79,33912,63,Emerging (outpacing Maine)
+722,Food services & drinking places,1062,980,-7.7,-0.5,1.11,32466,61,Not flagged by this screen
+621,Ambulatory health care,488,532,9.0,21.9,0.84,74199,139,Not flagged by this screen
+551,Management of companies,126,182,44.4,45.8,0.96,120866,226,Not flagged by this screen
+336,Transportation equipment mfg.,188,118,-37.2,7.5,0.92,62200,116,Not flagged by this screen
+332,Fabricated metal products,133,117,-12.0,-6.0,1.12,61883,116,Not flagged by this screen
+424,Wholesale: nondurable goods,100,85,-15.0,-2.0,0.53,43090,81,Not flagged by this screen
+812,Personal & laundry services,72,70,-2.8,2.2,0.62,34697,65,Not flagged by this screen
+524,Insurance carriers & agencies,53,57,7.5,1.2,0.3,94084,176,Not flagged by this screen
+484,Truck transportation,73,50,-31.5,-11.4,0.46,56784,106,Not flagged by this screen
+562,Waste management & remediation,37,42,13.5,14.2,1.14,91331,171,Not flagged by this screen
+423,Wholesale: durable goods,37,30,-18.9,2.9,0.12,76482,143,Not flagged by this screen
