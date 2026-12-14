@@ -54,12 +54,7 @@ def town_stats(code, pop, county, wac, rac, od):
 def observations(s, c):
     """Rule-based, data-only observations; every sentence is computed from the figures shown."""
     obs = []
-    if s["pct"] > c["pct"] + 1:
-        obs.append(f"Grew faster than the County ({s['pct']:.1f}% against {c['pct']:.1f}%).")
-    elif s["pct"] < c["pct"] - 1:
-        obs.append(f"Grew more slowly than the County ({s['pct']:.1f}% against {c['pct']:.1f}%).")
-    else:
-        obs.append(f"Grew at about the County rate ({s['pct']:.1f}% against {c['pct']:.1f}%).")
+    obs.append(f"Estimated population change since 2020: {s['pct']:.1f}%, against {c['pct']:.1f}% for the County.")
     if s["jobs_per_resw"] is not None:
         if s["jobs_per_resw"] >= 1:
             obs.append(f"An employment center: {s['jobs']:,.0f} jobs are located here, more than the "
@@ -67,9 +62,8 @@ def observations(s, c):
         elif s["jobs_per_resw"] < 0.4:
             obs.append(f"Mainly residential: {s['jobs']:,.0f} jobs for {s['resw']:,.0f} employed residents.")
     if s["in_county"] is not None and c["in_county"] is not None:
-        rel = "more" if s["in_county"] > c["in_county"] else "fewer"
-        obs.append(f"{s['in_county']:.0f}% of employed residents work inside Lincoln County ({rel} than the "
-                   f"19-town average of {c['in_county']:.0f}%).")
+        obs.append(f"An estimated {s['in_county']:.0f}% of employed residents work inside Lincoln County "
+                   f"(19-town average {c['in_county']:.0f}%).")
     if s["res_older"] is not None and c["res_older"] is not None and s["res_older"] > c["res_older"] + 3:
         obs.append(f"An older workforce: {s['res_older']:.0f}% of employed residents are 55 or older "
                    f"(19-town average {c['res_older']:.0f}%).")
@@ -91,11 +85,20 @@ def acs_rows(t, c, m):
 def acs_obs(name, t, c):
     obs = []
     if t.get("seasonal") is not None and t["seasonal"] > c["seasonal"] + 10:
-        obs.append(f"Seasonal homes make up {t['seasonal']:.0f}% of housing, against {c['seasonal']:.0f}% countywide.")
+        obs.append(f"An estimated {t['seasonal']:.0f}% of housing is seasonal or recreational, against {c['seasonal']:.0f}% countywide.")
     if t.get("income") is not None:
         rel = t["income"] / c["income"]
         if rel >= 1.2 or rel <= 0.85:
-            obs.append(f"Median household income is ${t['income']:,.0f}, {'above' if rel > 1 else 'below'} the County's ${c['income']:,.0f}.")
+            m1, m2 = t.get("income_moe"), c.get("income_moe")
+            if m1 and m2:
+                big = abs(t["income"] - c["income"]) > (m1 ** 2 + m2 ** 2) ** 0.5
+                tail = ("; the difference is larger than the combined 90% margin of error" if big
+                        else "; the margins of error overlap, so the two may not differ")
+            else:
+                tail = ""
+            obs.append(f"Estimated median household income is ${t['income']:,.0f}"
+                       + (f" (&plusmn;${m1:,.0f})" if m1 else "")
+                       + f", against ${c['income']:,.0f} countywide{tail}.")
     return obs
 
 
