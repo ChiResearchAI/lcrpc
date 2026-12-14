@@ -149,7 +149,8 @@ def fetch_lodes():
 
 
 ACS_VARS = {"B19013_001E": "median_hh_income", "B25077_001E": "median_home_value", "B25003_001E": "occupied_units",
-            "B25003_002E": "owner_occupied", "B25004_006E": "seasonal_vacant", "B25002_001E": "housing_units"}
+            "B25003_002E": "owner_occupied", "B25004_006E": "seasonal_vacant", "B25002_001E": "housing_units",
+            "B19013_001M": "median_hh_income_moe", "B25077_001M": "median_home_value_moe"}
 
 
 def fetch_acs():

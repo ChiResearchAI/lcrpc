@@ -6,7 +6,7 @@ FOOT = ("Sources: U.S. Census Bureau, Population Estimates Program (Vintage {pv}
         "U.S. Census Bureau, LEHD Origin-Destination Employment Statistics (LODES 8, {ly}, all jobs). "
         "LODES figures include statistical noise added by the Census Bureau to protect confidentiality; "
         "treat small-town job counts as approximate. American Community Survey {ay} 5-year estimates "
-        "({ay0}–{ay}) carry wide margins of error for small towns.")
+        "({ay0}–{ay}) carry wide margins of error for small towns; dollar figures show the Census Bureau 90% margin of error (±).")
 
 
 def load():
@@ -24,6 +24,7 @@ def acs_measures(r):
     g = lambda k: float(r[k]) if r.get(k) not in ("", None) else None
     hu, occ = g("housing_units"), g("occupied_units")
     return {"income": g("median_hh_income"), "home": g("median_home_value"),
+            "income_moe": g("median_hh_income_moe"), "home_moe": g("median_home_value_moe"),
             "own": 100 * g("owner_occupied") / occ if occ else None,
             "seasonal": 100 * g("seasonal_vacant") / hu if hu else None}
 
@@ -76,13 +77,15 @@ def observations(s, c):
 
 
 def acs_rows(t, c, m):
-    def f(v, kind):
+    def f(v, kind, moe=None):
         if v is None:
             return "n/a"
-        return f"${v:,.0f}" if kind == "$" else f"{v:.0f}%"
+        if kind == "$":
+            return f"<span style='white-space:nowrap'>${v:,.0f}</span>" + (f" <span class='moe'>&plusmn;${moe:,.0f}</span>" if moe else "")
+        return f"{v:.0f}%"
     rows = [("Median household income", "income", "$"), ("Median home value (owner-occupied)", "home", "$"),
             ("Homeownership rate (occupied homes)", "own", "%"), ("Seasonal or recreational homes, share of all housing", "seasonal", "%")]
-    return "".join(f"<tr><td>{n}</td><td>{f(t.get(k), u)}</td><td>{f(c[k], u)}</td><td>{f(m[k], u)}</td></tr>" for n, k, u in rows)
+    return "".join(f"<tr><td>{n}</td><td>{f(t.get(k), u, t.get(k + '_moe'))}</td><td>{f(c[k], u, c.get(k + '_moe'))}</td><td>{f(m[k], u, m.get(k + '_moe'))}</td></tr>" for n, k, u in rows)
 
 
 def acs_obs(name, t, c):

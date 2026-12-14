@@ -43,7 +43,7 @@ h1{font-size:24px;margin:0 0 4px} h2{font-size:17px;margin:28px 0 8px;border-bot
 .sub{color:#666;font-size:13px;margin-bottom:18px} .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 .tile{border:1px solid #e6e6e6;border-radius:8px;padding:12px} .tile .k{font-size:12px;color:#666} .tile .v{font-size:24px;font-weight:600;margin:4px 0}
 .tile .c{font-size:12px;color:#666} table{border-collapse:collapse;width:100%;font-size:13px} th,td{padding:6px 8px;border-bottom:1px solid #eee;text-align:right}
-th:first-child,td:first-child{text-align:left} th{color:#666;font-weight:600} img{max-width:100%} .note{font-size:12px;color:#666}
+th:first-child,td:first-child{text-align:left} th{color:#666;font-weight:600} img{max-width:100%} .note{font-size:12px;color:#666} .moe{white-space:nowrap;color:#666;font-size:0.9em}
 ul{padding-left:20px} a{color:#257de0} @page{size:letter;margin:12mm} @media print{body{font-size:10px;line-height:1.3;margin:0;max-width:none} .tiles{grid-template-columns:repeat(4,1fr);gap:8px} .tile{break-inside:avoid;padding:8px} .tile .v{font-size:20px} img{max-height:150px;display:block} h2{margin:8px 0 4px;font-size:13px} td,th{padding:2px 6px} ul{margin:4px 0} .page{break-after:page}}
 """
 
